@@ -34,7 +34,7 @@ vercel --prod
 
 ### Important
 - If you add/change `GEMINI_API_KEY` after deploying, you must **redeploy** (Vercel → Deployments → ⋯ → Redeploy) for it to take effect.
-- Optional env var: `GEMINI_MODEL` (default `gemini-2.5-flash`, falls back to `gemini-2.0-flash`).
+- Optional env var: `GEMINI_MODEL` (default `gemini-3.8-flash`).
 
 ## 3. Run locally (optional)
 ```bash

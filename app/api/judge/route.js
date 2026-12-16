@@ -143,13 +143,13 @@ export async function POST(req) {
     const pfp = await fetchPfp(handle);
     if (!pfp) return NextResponse.json({ error: `Couldn't load @${handle}'s pfp. Check the handle and try again.` }, { status: 404 });
 
-    const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+    const model = process.env.GEMINI_MODEL || "gemini-3.8-flash";
     let raw;
     try {
       raw = await askGemini(apiKey, model, handle, pfp);
     } catch (e) {
       // One fallback model attempt
-      if (model !== "gemini-2.0-flash") raw = await askGemini(apiKey, "gemini-2.0-flash", handle, pfp);
+      if (model !== "gemini-3.8-flash") raw = await askGemini(apiKey, "gemini-3.8-flash", handle, pfp);
       else throw e;
     }
     const verdict = enforce(raw);
