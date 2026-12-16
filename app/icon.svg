@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect x="14" y="14" width="484" height="484" rx="96" fill="#e8d2af" stroke="#1a1a1c" stroke-width="24"/>
+<path d="M84 392 L196 300 L268 340 L408 170" fill="none" stroke="#a5192d" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="408,118 438,212 344,190" fill="#a5192d" stroke="#1a1a1c" stroke-width="12" stroke-linejoin="round"/>
+<rect x="56" y="96" width="300" height="156" rx="42" fill="#1a1a1c"/>
+<text x="206" y="205" font-family="Arial, sans-serif" font-weight="900" font-size="92" fill="#fff8ec" text-anchor="middle">+999</text>
+<text x="256" y="462" font-family="Arial, sans-serif" font-weight="900" font-size="84" fill="#1a1a1c" text-anchor="middle">AURA</text>
+<path d="M428 266 L438 290 L462 300 L438 310 L428 334 L418 310 L394 300 L418 290 Z" fill="#a5192d"/>
+<path d="M84 274 L91 293 L110 300 L91 307 L84 326 L77 307 L58 300 L77 293 Z" fill="#1a1a1c"/>
+<path d="M428 396 L435 413 L452 420 L435 427 L428 444 L421 427 L404 420 L421 413 Z" fill="#1a1a1c"/>
+</svg>
